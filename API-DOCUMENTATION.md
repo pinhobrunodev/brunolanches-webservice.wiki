@@ -33,8 +33,8 @@
                 "email": "bruno@gmail.com",
 		"cpf":"999.999.999-99",
 	        "date": "21/11/1980",
-		"address": "Avenida Artemia Pires,Hortoo Florestal",
-		"number": "Casa 18"
+		"address": "Avenida 1234,Condominio A",
+		"number": "Casa 90"
     }
 
 ```
@@ -62,8 +62,8 @@
          "email": "bruno@gmail.com",
          "cpf":"999.999.999-99",
          "date": "21/11/1980",
-         "address": "Avenida Artemia Pires,Hortoo Florestal",
-	 "number": "Casa 18"
+         "address": "Avenida 1234,Condominio A",
+	 "number": "Casa 90"
 	
 }
 ```
@@ -100,8 +100,8 @@
     "phone": "75981395179",
     "email": "bruno@gmail.com",
     "date": "1980-11-21",
-    "address": "Avenida Artemia Pires,Hortoo Florestal",
-    "number": "Casa 18"
+    "address": "Avenida 1234,Condominio A",
+    "number": "Casa 90"
   }
 ]
  ```
@@ -125,8 +125,8 @@
     "phone": "75981395179",
     "email": "bruno@gmail.com",
     "date": "1980-11-21",
-    "address": "Avenida Artemia Pires,Hortoo Florestal",
-    "number": "Casa 18"
+    "address": "Avenida 1234,Condominio A",
+    "number": "Casa 90"
   }
   ```
 
@@ -153,8 +153,8 @@
         "status": "PENDING",
         "client_name": "Bruno",
         "client_phone": "75981395179",
-        "address": "Avenida Artemia Pires,Hortoo Florestal",
-        "number": "Casa 18",
+        "address": "Avenida 1234,Condominio A",
+        "number": "Casa 90"
         "deliveryman_name": "marcos",
         "deliveryman_phone": "75981395174",
         "products": [
@@ -198,8 +198,8 @@
         "status": "DELIVERED",
         "client_name": "Bruno",
         "client_phone": "75981395179",
-        "address": "Avenida Artemia Pires,Hortoo Florestal",
-        "number": "Casa 18",
+        "address": "Avenida 1234,Condominio A",
+        "number": "Casa 90"
         "deliveryman_name": "marcos",
         "deliveryman_phone": "75981395174",
         "products": [
@@ -242,8 +242,8 @@
         "status": "PENDING",
         "client_name": "Bruno",
         "client_phone": "75981395179",
-        "address": "Avenida Artemia Pires,Hortoo Florestal",
-        "number": "Casa 18",
+        "address": "Avenida 1234,Condominio A",
+        "number": "Casa 90"
         "deliveryman_name": "marcos",
         "deliveryman_phone": "75981395174",
         "products": [
