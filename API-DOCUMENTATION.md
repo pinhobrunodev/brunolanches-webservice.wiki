@@ -1,4 +1,4 @@
-# 		                        API DOCUMENTATION   📖
+# 		                        API Documentation  📖
 
 
 
